@@ -1,23 +1,23 @@
 {
-    "redrawn": "2026-12-07",
-    "agentCommits": 539,
+    "redrawn": "2026-12-14",
+    "agentCommits": 564,
     "lastTicket": "FRM-509",
-    "ticketsClosed": 36,
-    "ticketsPlanned": 10,
+    "ticketsClosed": 26,
+    "ticketsPlanned": 17,
     "reviewer": "5 prs · 3 findings",
-    "skills": 38,
+    "skills": 39,
     "langs": [
-        ["typescript", 61.9],
-        ["go", 17.6],
-        ["javascript", 9.8],
-        ["swift", 4.5],
+        ["typescript", 61.3],
+        ["go", 17.4],
+        ["javascript", 10.8],
+        ["swift", 4.3],
         ["shell", 3.1]
     ],
     "lazy": [
-        ["morning", 170],
-        ["daytime", 4242],
-        ["evening", 3984],
-        ["night", 524]
+        ["morning", 266],
+        ["daytime", 4526],
+        ["evening", 4043],
+        ["night", 526]
     ],
     "sixthSense": "4 rounds · 1 finding"
 }
